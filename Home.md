@@ -1,1 +1,1 @@
-Welcome to the CAKE-Algorand wiki!
+Welcome to the CAKE-Algorand wiki!!
